@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176903709899",
+    "project_id": "compose-authentication-2aaf9",
+    "storage_bucket": "compose-authentication-2aaf9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176903709899:android:0196ff143b759ee2fa674e",
+        "android_client_info": {
+          "package_name": "com.example.composefirebaseauthentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXdj5YKtJsHz3p_PR0Uoo3HCrxQ8G6kPg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
